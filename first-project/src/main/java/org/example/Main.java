@@ -8,19 +8,17 @@ public class Main {
         float f = 2.2f;
         String s = "just-string";
         boolean l = true;
-//        System.out.println(a + b);
+        int c = 7;
+        int e = 3;
 
-//        if (a > 0) {
-//            System.out.println(a);
-//        }else{
-//            System.out.println("a<=0");
-//        }
-//        int i = 0;
-//        while(i < 10){
-//            System.out.println(i);
-//            i++;
-//        }
+        int max = a;
 
+        if (b > max) max = b;
+        if (c > max) max = c;
+        if (e > max) max = e;
+
+        System.out.println("максимум из четырех целых чисел: " + max);
+        
         Human human = new Human(30, 180);
         Human human1 = new Human(29, 179);
         Human baby1 = new Human(55);

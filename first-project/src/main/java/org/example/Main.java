@@ -4,7 +4,9 @@ public class Main {
     public static void main(String[] args) {
         int a = -1;
         int b = 2;
-        double d = 2.2;
+        int c = 56;
+        int d = 30;
+        double h = 2.2;
         float f = 2.2f;
         String s = "just-string";
         boolean l = true;
@@ -20,7 +22,14 @@ public class Main {
 //            System.out.println(i);
 //            i++;
 //        }
-
+        int array[] = {a, b, c, d};
+        int max_val = 0;
+        for (int i = 0; i < array.length; i++){
+            if (array[i] > max_val) {
+                max_val = array[i];
+            }
+        }
+        System.out.println(max_val);
         Human human = new Human(30, 180);
         Human human1 = new Human(29, 179);
         Human baby1 = new Human(55);

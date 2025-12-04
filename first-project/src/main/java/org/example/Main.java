@@ -1,8 +1,9 @@
 package org.example;
+java.util.Scanner
 
 public class Main {
     public static void main(String[] args) {
-        int a = -1;
+/*        int a = -1;
         int b = 2;
         double d = 2.2;
         float f = 2.2f;
@@ -28,6 +29,17 @@ public class Main {
 
         System.out.println(baby1.olderThan18());
         System.out.println(human.getAge());
+ */
+        Scanner scanner = new Scanner();
+        int maxValue = 0;
+
+        for (int i = 0; i < 4; i++) {
+            int x = scanner.nextInt();
+            if (x > maxValue) {
+                maxValue = x;
+            }
+        }
+        System.out.println("Наибольшее из 4-х чисел: " + maxValue + ".");
 
     }
 }

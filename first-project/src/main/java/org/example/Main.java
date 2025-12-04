@@ -1,33 +1,22 @@
-package org.example;
-
 public class Main {
     public static void main(String[] args) {
-        int a = -1;
-        int b = 2;
-        double d = 2.2;
-        float f = 2.2f;
-        String s = "just-string";
-        boolean l = true;
-//        System.out.println(a + b);
-
-//        if (a > 0) {
-//            System.out.println(a);
-//        }else{
-//            System.out.println("a<=0");
-//        }
-//        int i = 0;
-//        while(i < 10){
-//            System.out.println(i);
-//            i++;
-//        }
-
-        Human human = new Human(30, 180);
-        Human human1 = new Human(29, 179);
-        Human baby1 = new Human(55);
+        // Объявляем четыре целых числа
+        int num1 = 25;
+        int num2 = 100;
+        int num3 = 78;
+        int num4 = 42;
 
 
-        System.out.println(baby1.olderThan18());
-        System.out.println(human.getAge());
+        int max1_2 = Math.max(num1, num2); // Максимум из num1 и num2
+        int max3_4 = Math.max(num3, num4); // Максимум из num3 и num4
+        int overallMax = Math.max(max1_2, max3_4); // Максимум из двух промежуточных максимумов
 
+        // Выводим результат
+        System.out.println("Число 1: " + num1);
+        System.out.println("Число 2: " + num2);
+        System.out.println("Число 3: " + num3);
+        System.out.println("Число 4: " + num4);
+        System.out.println("--------------------");
+        System.out.println("Максимальное число из четырех: " + overallMax);
     }
 }

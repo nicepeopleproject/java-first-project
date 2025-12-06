@@ -20,6 +20,13 @@ public class Main {
 //            System.out.println(i);
 //            i++;
 //        }
+        int n = 4;
+        int mx = 0;
+        int arr[] = {10, -2, 120, 65};
+        for(int i = 0; i < n; i++) {
+        	if(arr[i] > mx) mx = arr[i];
+        }
+        System.out.println(mx);
 
         Human human = new Human(30, 180);
         Human human1 = new Human(29, 179);

@@ -1,6 +1,5 @@
 public class Main {
     public static void main(String[] args) {
-        // Задаем четыре числа
         int num1 = 15;
         int num2 = 42;
         int num3 = 7;

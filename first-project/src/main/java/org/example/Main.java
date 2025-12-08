@@ -1,33 +1,15 @@
 package org.example;
 
-public class Main {
+public class Main{
     public static void main(String[] args) {
-        int a = -1;
-        int b = 2;
-        double d = 2.2;
-        float f = 2.2f;
-        String s = "just-string";
-        boolean l = true;
-//        System.out.println(a + b);
-
-//        if (a > 0) {
-//            System.out.println(a);
-//        }else{
-//            System.out.println("a<=0");
-//        }
-//        int i = 0;
-//        while(i < 10){
-//            System.out.println(i);
-//            i++;
-//        }
-
-        Human human = new Human(30, 180);
-        Human human1 = new Human(29, 179);
-        Human baby1 = new Human(55);
-
-
-        System.out.println(baby1.olderThan18());
-        System.out.println(human.getAge());
-
+        treug treug1=new treug(2.1);
+        System.out.printf("Периметр треугольника: %.2f\n",treug1.getP());
+        System.out.printf("Площадь треугольника: %.2f\n",treug1.getS());
+        krug krug1=new krug(4);
+        System.out.printf("Периметр круга: %.2f\n",krug1.getP());
+        System.out.printf("Площадь круга: %.2f\n",krug1.getS());
+        prymoug prymoug1=new prymoug(3,4);
+        System.out.printf("Периметр прямоульника: %.2f\n",prymoug1.getP());
+        System.out.printf("Площадь прямоугольника: %.2f\n",prymoug1.getS());
     }
 }

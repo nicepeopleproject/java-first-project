@@ -17,7 +17,6 @@ public class Main {
         if (d > max) {
             max = d;
         }
-
         System.out.println("Максимальное число: " + max);
     }
 }

@@ -29,5 +29,16 @@ public class Main {
         System.out.println(baby1.olderThan18());
         System.out.println(human.getAge());
 
+        System.out.println("\n--- Поиск максимума из четырёх чисел ---");
+
+        int num1 = 15;
+        int num2 = -8;
+        int num3 = 42;
+        int num4 = 27;
+
+        int max = Math.max(Math.max(num1, num2), Math.max(num3, num4));
+
+        System.out.println("Числа: " + num1 + ", " + num2 + ", " + num3 + ", " + num4);
+        System.out.println("Максимальное число: " + max);
     }
 }

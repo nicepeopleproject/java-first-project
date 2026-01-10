@@ -20,7 +20,16 @@ public class Main {
 //            System.out.println(i);
 //            i++;
 //        }
-
+         int n = 4;
+        int arr[] = {10, 2, 300, 4};
+        int i = 1;
+        max = arr[0];
+        while (i < n) {
+        	if(arr[i] > max) max = arr[i];
+            i++;
+        }
+        System.out.println(max);
+        
         Human human = new Human(30, 180);
         Human human1 = new Human(29, 179);
         Human baby1 = new Human(55);
